@@ -31,4 +31,4 @@ The complete Arduino source code is available in:
 `SmartHomeSecuritySystem.ino`
 
 ## Author
-Student Embedded Systems Project – Unit 5013
+Student Embedded Systems Project
