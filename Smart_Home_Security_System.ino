@@ -55,7 +55,8 @@ void loop() {
   }
   // ----------------------------------------------
 
-// GAS SENSOR LOGIC 3: The alarm is triggered if any 1, 2, or all 3 sensors exceed the threshold.  bool gasDanger = (gasVal1 > gasThreshold || gasVal2 > gasThreshold || gasVal3 > gasThreshold);
+// GAS SENSOR LOGIC 3: The alarm is triggered if any 1, 2, or all 3 sensors exceed the threshold.  
+  bool gasDanger = (gasVal1 > gasThreshold || gasVal2 > gasThreshold || gasVal3 > gasThreshold);
 
 // 2. Handling a gas warning
   if (gasDanger) {
